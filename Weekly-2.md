@@ -1,0 +1,2 @@
+### Report
+* Miguel Ángel Arcila was responsible for creating the domain map, David Restrepo completed the template of the requirements, and Sebastian Castaño prioritized the requirements using the MoSCoW method.
