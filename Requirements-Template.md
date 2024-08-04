@@ -1,3 +1,5 @@
-<img width="530" alt="Captura de pantalla 2024-07-31 a la(s) 4 24 13 p  m" src="https://github.com/user-attachments/assets/37b9db7d-937c-4c77-bad4-0dacc7e1e447">
+
+<img width="531" alt="Captura de pantalla 2024-08-04 a la(s) 4 37 28 p  m" src="https://github.com/user-attachments/assets/0181becf-8cb1-4f39-8b58-162c22a214b6">
+
 
 * [Excel](https://eafit-my.sharepoint.com/:x:/g/personal/drestrepoa_eafit_edu_co/EXfTzvqIWOZPoDrjB2oBQksBQMyhauV3CY6sZdj58tFHJQ?e=YctljK)
