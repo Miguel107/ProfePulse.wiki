@@ -3,7 +3,7 @@
 ## 1. Introduction
 
 ### 1.1. Purpose
-Delineate the purpose of the software to be specified. Define the reason(s) for which the software is being developed or modified.
+At EAFIT University, the process of selecting a schedule is a crucial moment for students, as it not only defines the class timings but also involves choosing the professor who will educate them for an entire semester. Despite being such an important decision, the information about professors is often scarce or nonexistent. Therefore, a web application will be developed to enable students to make well-informed decisions, thereby increasing their satisfaction with the chosen professors.
 
 ### 1.2. Scope
 Describe the scope of the software under consideration by:
