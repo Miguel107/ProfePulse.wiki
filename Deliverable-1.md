@@ -12,7 +12,7 @@ Describe the scope of the software under consideration by:
 - Describing the application of the software being specified, including relevant benefits, objectives, and goals;
 - Being consistent with similar statements in higher-level specifications (e.g., the system requirements specification), if they exist.
 
-* The web application, named ProfePulse, will allow students to search for and access professors' profiles, where they will find comments left by other students and can also upload their own. The aim is to provide students with sufficient information about the professors they will choose for the upcoming semester, thereby increasing the likelihood of greater satisfaction with their decision.
+* The web application, named ProfePulse, will allow students to search for and access teachers profiles, where they will find reviews left by other students and can also upload their own. The aim is to provide students with sufficient information about the teachers they will choose for the upcoming semester, thereby increasing the likelihood of greater satisfaction with their decision.
 
 ### 1.3. Product Overview
 
