@@ -11,7 +11,8 @@ Describe the scope of the software under consideration by:
 - Explaining what the software product(s) will do;
 - Describing the application of the software being specified, including relevant benefits, objectives, and goals;
 - Being consistent with similar statements in higher-level specifications (e.g., the system requirements specification), if they exist.
-The web application, named ProfePulse, will allow students to search for and access professors' profiles, where they will find comments left by other students and can also upload their own. The aim is to provide students with sufficient information about the professors they will choose for the upcoming semester, thereby increasing the likelihood of greater satisfaction with their decision.
+
+* The web application, named ProfePulse, will allow students to search for and access professors' profiles, where they will find comments left by other students and can also upload their own. The aim is to provide students with sufficient information about the professors they will choose for the upcoming semester, thereby increasing the likelihood of greater satisfaction with their decision.
 
 ### 1.3. Product Overview
 
@@ -147,4 +148,4 @@ All members must appear in the video.
 ## 5. Project Management
 Create the project in GitHub and record top 20 requirements.
 Record weekly meetings (each student should answer: What did you do last week? What are you going to do this week? Are there any obstacles in the way?).
-Report retrospective (the team must answer: What should we continue to do (best practices)? What should we start doing (process improvements)? What should we stop doing
+Report retrospective (the team must answer: What should we continue to do (best practices)? What should we start doing (process improvements)? What should we stop doin
