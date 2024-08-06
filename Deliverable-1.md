@@ -109,9 +109,22 @@ Define all inputs into and outputs from the software system. Each interface defi
 - End messages.
 
 ### 3.2. Functions
-Functional requirements describe the system or system element functions or tasks to be performed. Define the fundamental actions that must take place in the software in accepting and processing the inputs and in processing and generating the outputs.
+* FR01: The system shall provide the administrators with the ability to add new teachers to the system providing names, departments and subjects they teach.
+* FR02: The system shall provide the users with the ability to write and upload reviews about the teachers.
+* FR03: The system shall provide the users with the ability to search for teachers by name, department or subject.
+* FR04: The system shall provide the users with the ability to see a detailed teacher profile including past reviews, ratings and class statistics.
+* FR05: While an user is on the teacher's profile the system shall display reviews wrote by users.
+* FR06: The system shall provide the administrators with the ability to edit or remove teachers from the database.
+* FR07: The system shall provide the administrators with the ability to remove inappropriate reviews.
+* FR08: The system shall provide the user with the ability to register using an EAFIT´s email.
+* FR09: The system shall provide the administrators with the ability to suspend or ban users. 
+* FR10: The system should provide the users with the ability to sort or filter teachers  by average rating. 
+* FR11: The system should  provide the users with the ability to edit or delete their own reviews.
+* FR12: The system should provide the users with the ability to have anonimity in their own reviews.
+* FR13: After the user submits the email to register, the system   could send a verification email to confirm registration. 
+* FR14: The system could provide the users with the ability to send direct messages to other users.
 
-Each team must define at least 20 functional requirements.
+     
 
 ### 3.3. Usability Requirements
 Define usability (quality in use) requirements. Usability requirements and objectives for the software system include measurable effectiveness, efficiency, and satisfaction criteria in specific contexts of use.
