@@ -6,7 +6,7 @@
 At EAFIT University, the process of selecting a schedule is a crucial moment for students, as it not only defines the class timings but also involves choosing the teachers who will educate them for an entire semester. Despite being such an important decision, the information about teachers is often scarce or nonexistent. Therefore, a web application will be developed to enable students to make well-informed decisions, thereby increasing their satisfaction with the chosen teachers.
 
 ### 1.2. Scope
-* The web application, named ProfePulse, will allow students to search for and access teachers profiles, where they will find reviews left by other students and can also upload their own. The aim is to provide students with sufficient information about the teachers they will choose for the upcoming semester, thereby increasing the likelihood of greater satisfaction with their decision.
+The web application, named ProfePulse, will allow students to search for and access teachers profiles, where they will find reviews left by other students and can also upload their own. The aim is to provide students with sufficient information about the teachers they will choose for the upcoming semester, thereby increasing the likelihood of greater satisfaction with their decision.
 
 ### 1.3. Product Overview
 
