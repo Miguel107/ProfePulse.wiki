@@ -47,6 +47,14 @@ Provide a general description of any other items that will limit the supplier's 
 - Criticality of the application;
 - Safety and security considerations;
 - Physical/mental considerations.
+#### Regulatory Policies:
+* Reviews must adhere to an appropriate language and conduct (e.g., no disrespect, insults, etc.).
+#### Hardware Limitations:
+* Server capabilities must support peak usage times, especially during course registration periods.
+#### Parallel Operation:
+* The system should support multiple users simultaneously without performance degradation.
+#### Quality Requirements:
+* High reliability and availability, especially during critical periods like course selection.
 
 ### 1.4. Definitions
 Spell out or define all acronyms and abbreviations used in the documents. List, in alphabetical order, the definitions of the technical concepts used in the SRS document.
