@@ -26,7 +26,14 @@ If the product is an element of a larger system, then identify the interfaces be
 #### 1.3.2. Product Functions
 
 #### 1.3.3. User Characteristics
-Describe those general characteristics of the intended groups of users of the product including characteristics that may influence usability, such as educational level, experience, disabilities, and technical expertise.
+# User Characteristics
+#### Students:
+Varying levels of technical expertise.
+Familiar with basic web navigation and search functionalities.
+Seeking detailed information about teachers to make informed decisions.
+#### Administrators:
+Moderate to high technical expertise.
+Responsible for managing user accounts, teacher profiles, and review content.
 
 #### 1.3.4. Limitations
 Provide a general description of any other items that will limit the supplier's options, including:
