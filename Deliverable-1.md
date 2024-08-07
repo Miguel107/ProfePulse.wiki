@@ -121,9 +121,9 @@ Define all inputs into and outputs from the software system. Each interface defi
 * FR10: The system should provide the users with the ability to sort or filter teachers  by average rating. 
 * FR11: The system should  provide the users with the ability to edit or delete their own reviews.
 * FR12: The system should provide the users with the ability to have anonimity in their own reviews.
-* FR13: After the user submits the email to register, the system   could send a verification email to confirm registration. 
+* FR13: After the user submits the email to register, the system could send a verification email to confirm registration. 
 * FR14: The system could provide the users with the ability to send direct messages to other users.
-
+* FR15: While an user is on the teacher´s profile the system   should display the average rating of the teacher
      
 
 ### 3.3. Usability Requirements
@@ -131,6 +131,11 @@ Define usability (quality in use) requirements. Usability requirements and objec
 
 Each team must define at least 5 usability requirements.
 
+* UR01: The system shall display confirmation messages for actions like submitting reviews, registering, and editing profiles.
+* UR02: The system should have an user-friendly interface easy to navigate. 
+* UR03: The system should maintain a consistent layout and design throughout all pages and features.
+* UR04: The interface should be clean and free of unnecessary elements that could distract users or complicate the task at hand.
+* UR05: The system shall help users avoid mistakes by asking for confirmation before performing irreversible actions, such as deleting a review, to prevent accidental deletions.
 ### 3.4. Performance Requirements
 A requirement that defines the extent or how well, and under what conditions, a function or task is to be performed. These are quantitative requirements of system performance and are verifiable individually. Note that there may be more than one performance requirement associated with a single function, functional requirement, or task. Specify both the static and the dynamic numerical requirements placed on the software or on human interaction with the software as a whole. Static numerical requirements may include the following:
 - The number of terminals to be supported;
