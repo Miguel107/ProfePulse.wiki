@@ -5,4 +5,4 @@
 ## David Restrepo
 * This week, I worked with the team to complete the remaining requirements and subsequently developed the requirements specification template. I initially had difficulty understanding the template, but after receiving feedback, I was able to complete it more effectively. Next week, I will meet with the team to define the requirements we will develop during this sprint and will also format Deliverable 1.
 ## Miguel Angel Arcila 
-This week I worked on the domain map, making the corrections that the professor gave us. Next week, we will start developing the requirements. There were no obstacles to the development of the project this week.
+* This week I worked on the domain map, making the corrections that the professor gave us. Next week, we will start developing the requirements. There were no obstacles to the development of the project this week.
