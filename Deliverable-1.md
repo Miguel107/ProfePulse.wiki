@@ -211,7 +211,10 @@ Each team must define at least 5 usability requirements.
 * LDR06: The system must retain information on users, teachers, reviews, and activities for a minimum period of five years, allowing for future consultation and auditing.
 
 ### 3.6. Design Constraints
-A requirement that limits the options open to a designer of a solution by imposing immovable boundaries and limits (e.g., the system shall incorporate a legacy or provided system element, or certain data shall be maintained in an on-line repository). Specify constraints on the system design imposed by external standards, regulatory requirements, or project limitations.
+* DC01: The system must integrate and utilize EAFIT's official email system for user registration and authentication. Only users with email addresses ending in @eafit.edu.co will be allowed to register.
+* DC02: All information, including user data, teacher data, reviews, and ratings, must be stored in a secure online repository that complies with information security standards.
+* DC03: The system must implement automatic filters and manual moderation to ensure that comments made by users do not contain disrespectful language, offensive content, or insults. Comments that do not comply with these rules will be deleted or not allowed to be published.
+* DC04: The system must include a disclaimer stating that it is not responsible for the veracity of the comments and ratings published, as these represent personal and subjective opinions of the students.
 
 ## 4. Video
 Add the link to the video, ensuring access: YouTube, Vimeo.
