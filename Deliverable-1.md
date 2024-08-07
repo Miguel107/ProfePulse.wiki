@@ -13,14 +13,14 @@ The web application, named ProfePulse, will allow students to search for and acc
 #### 1.3.1. Product Perspective
 ProfePulse is an independent web application designed to assist students in selecting their teachers based on peer reviews. it provides valuable information to help students make better-informed decisions. The following constraints and interfaces must be considered:
 
-System Interfaces: As an independent system, ProfePulse does not directly interface with the university’s registration system. Manual data input or scraping tools might be used for updating teacher profiles and class schedules.
-User Interfaces: Intuitive web-based interface for students to search, view, and review teacher profiles. Administrative interface for managing content and user accounts.
-Hardware Interfaces: Servers capable of handling high traffic during peak times, with redundancy to ensure reliability.
-Software Interfaces: The system may utilize APIs for external data sources or internal functionalities, but does not connect with the university’s systems.
-Communications Interfaces: Secure HTTP/HTTPS protocols for data transmission. Support for email notifications and alerts.
-Memory: Adequate server memory to support database operations and user interactions without performance degradation.
-Operations: 24/7 availability with maintenance windows scheduled during off-peak hours.
-Site Adaptation Requirements: Deployment on dedicated servers or a trusted cloud provider, with scalability to handle future growth.
+*System Interfaces: As an independent system, ProfePulse does not directly interface with the university’s registration system. Manual data input or scraping tools might be used for updating teacher profiles and class schedules.
+*User Interfaces: Intuitive web-based interface for students to search, view, and review teacher profiles. Administrative interface for managing content and user accounts.
+*Hardware Interfaces: Servers capable of handling high traffic during peak times, with redundancy to ensure reliability.
+*Software Interfaces: The system may utilize APIs for external data sources or internal functionalities, but does not connect with the university’s systems.
+*Communications Interfaces: Secure HTTP/HTTPS protocols for data transmission. Support for email notifications and alerts.
+*Memory: Adequate server memory to support database operations and user interactions without performance degradation.
+*Operations: 24/7 availability with maintenance windows scheduled during off-peak hours.
+*Site Adaptation Requirements: Deployment on dedicated servers or a trusted cloud provider, with scalability to handle future growth.
 
 #### 1.3.2. Product Functions
 
@@ -56,12 +56,12 @@ Provide a general description of any other items that will limit the supplier's 
 * High reliability and availability, especially during critical periods like course selection.
 
 ### 1.4. Definitions
-API (Application Programming Interface): A set of protocols for building and interacting with software applications.
-HTTP/HTTPS (HyperText Transfer Protocol/Secure): Protocols for transmitting data over the web, with HTTPS providing a secure layer.
-Redundancy: The inclusion of extra components that are not strictly necessary to functioning, used to increase reliability.
-Scalability: The capability of a system to handle a growing amount of work or its potential to accommodate growth.
-SRS (Software Requirements Specification): A document that describes the functionalities and constraints of a software system.
-User Interface (UI): The space where interactions between humans and machines occur, particularly the design of web pages in this context.
+*API (Application Programming Interface): A set of protocols for building and interacting with software applications.
+*HTTP/HTTPS (HyperText Transfer Protocol/Secure): Protocols for transmitting data over the web, with HTTPS providing a secure layer.
+*Redundancy: The inclusion of extra components that are not strictly necessary to functioning, used to increase reliability.
+*Scalability: The capability of a system to handle a growing amount of work or its potential to accommodate growth.
+*SRS (Software Requirements Specification): A document that describes the functionalities and constraints of a software system.
+*User Interface (UI): The space where interactions between humans and machines occur, particularly the design of web pages in this context.
 
 ## 2. References
 a) Sample Input/Output Formats:
