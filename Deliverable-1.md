@@ -104,19 +104,88 @@ To describe each requirement, you should use the requirements writing template p
 Identify each requirement with a unique code. For example, FR01 (for functional requirements), PR02 (for performance requirements), UR03 (for usability requirements).
 
 ### 3.1. External Interfaces
-Define all inputs into and outputs from the software system. Each interface defined should include the following content:
-- Name of item;
-- Description of purpose;
-- Source of input or destination of output;
-- Valid range, accuracy, and/or tolerance;
-- Units of measure;
-- Timing;
-- Relationships to other inputs/outputs;
-- Screen formats/organization;
-- Window formats/organization;
-- Data formats;
-- Command formats;
-- End messages.
+#### Inputs
+##### Registration Form
+* Name of item: Registration Form
+* Description of purpose: Allow users to register on the system.
+* Source of input or destination of output: User
+* Valid range, accuracy, and/or tolerance: Must contain a valid EAFIT email.
+* Units of measure: Text
+* Timing: Real-time, at the moment of registration
+* Relationships to other inputs/outputs: Sends data to the authentication system and the user database.
+* Screen formats/organization: Text fields for email and password, registration button.
+* Window formats/organization: Modal window or dedicated registration screen.
+* Data formats: Plain text for email and password.
+* Command formats: Submit button ("Register").
+* End messages: Success message ("Registration complete") or error message ("Invalid email").
+##### Login Form
+* Name of item: Login Form
+* Description of purpose: Allow users to access their accounts.
+* Source of input or destination of output: User
+* Valid range, accuracy, and/or tolerance: Must contain a valid EAFIT email and correct password.
+* Units of measure: Text
+* Timing: Real-time, at the moment of login
+* Relationships to other inputs/outputs: Sends data to the authentication system.
+* Screen formats/organization: Text fields for email and password, login button.
+* Window formats/organization: Modal window or dedicated login screen.
+* Data formats: Plain text for email and password.
+* Command formats: Submit button ("Login").
+* End messages: Success message ("Login successful") or error message ("Invalid email or password").
+##### Teacher Search Form
+* Name of item: Teacher Search Form
+* Description of purpose: Allow users to search for teachers by name, department, or subject.
+* Source of input or destination of output: User
+* Valid range, accuracy, and/or tolerance: Valid text strings for the search fields.
+* Units of measure: Text
+* Timing: Real-time, at the moment of search
+* Relationships to other inputs/outputs: Sends data to the search system.
+* Screen formats/organization: Text fields for name, department, and subject, search button.
+* Window formats/organization: Search bar at the top of the page or dedicated section.
+* Data formats: Plain text.
+* Command formats: Submit button ("Search").
+* End messages: List of search results or message ("No results found").
+##### Review and Rating Form
+* Name of item: Review and Rating Form
+* Description of purpose: Allow users to write and upload reviews and ratings for teachers.
+* Source of input or destination of output: User
+* Valid range, accuracy, and/or tolerance: Ratings on a scale of 1 to 5 stars; text for reviews.
+* Units of measure: Stars (rating), text (reviews)
+* Timing: Real-time, at the moment of submitting reviews
+* Relationships to other inputs/outputs: Sends data to the reviews database.
+* Screen formats/organization: Text field for reviews, star selection for rating, submit button.
+* Window formats/organization: Section within the teacher's profile.
+* Data formats: Plain text and numeric value for stars.
+* Command formats: Submit button ("Submit review").
+* End messages: Success message ("Review submitted") or error message ("Error submitting review").
+#### Outputs
+##### Teacher Profile
+* Name of item: Teacher Profile
+* Description of purpose: Display detailed information about the teacher, including reviews and ratings.
+* Source of input or destination of output: Teachers and reviews database
+* Valid range, accuracy, and/or tolerance: N/A
+* Units of measure: N/A
+* Timing: Real-time, when accessing the profile
+* Relationships to other inputs/outputs: Displays data from search and reviews inputs.
+* Screen formats/organization: Teacher information, reviews, average rating.
+* Window formats/organization: Dedicated teacher profile page.
+* Data formats: Text, numeric values (rating).
+* Command formats: N/A
+* End messages: N/A
+##### Admin Panel
+* Name of item: Admin Panel
+* Description of purpose: Allow administrators to manage users, reviews, and teachers.
+* Source of input or destination of output: System database
+* Valid range, accuracy, and/or tolerance: N/A
+* Units of measure: N/A
+* Timing: Real-time, when accessing the panel
+* Relationships to other inputs/outputs: Interacts with all data inputs of the system.
+* Screen formats/organization: Sections for managing users, reviews, and teachers.
+* Window formats/organization: Administrative panel with different tabs or sections.
+* Data formats: Text, numeric values.
+* Command formats: Action buttons (e.g., "Delete", "Edit").
+* End messages: Confirmation messages for actions (e.g., "User deleted", "Teacher updated").
+
+
 
 ### 3.2. Functions
 * FR01: The system shall provide the administrators with the ability to add new teachers to the system providing names, departments and subjects they teach.
