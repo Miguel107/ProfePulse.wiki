@@ -1,1 +1,0 @@
-Last week, I worked on the domain map, making the corrections that the professor gave us. This week, we will start developing the requirements. There were no obstacles to the development of the project this week.
