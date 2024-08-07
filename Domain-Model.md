@@ -1,1 +1,1 @@
-![captura mapa de dominio](https://github.com/user-attachments/assets/219c68c9-6086-4013-8a5f-6fafbce43c06)
+![Mapa de dominio 2](https://github.com/user-attachments/assets/35e5b3bf-a74e-4e2f-a2d4-5e7946aa4da2)
