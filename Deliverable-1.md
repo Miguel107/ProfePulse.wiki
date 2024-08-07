@@ -60,7 +60,7 @@ Provide a general description of any other items that will limit the supplier's 
 Spell out or define all acronyms and abbreviations used in the documents. List, in alphabetical order, the definitions of the technical concepts used in the SRS document.
 
 ## 2. References
-a) *Sample Input/Output Formats:*
+a) Sample Input/Output Formats:
    - Sample Input:
      - A student searches for a professor by name or subject.
      - A student uploads a review of a professor, including rating and comments.
@@ -68,10 +68,10 @@ a) *Sample Input/Output Formats:*
      - Displays a list of professors that match the search criteria, with their respective ratings and reviews.
      - Confirmation message after a review has been successfully submitted.
    
-b) *Supporting or Background Information:*
+b) Supporting or Background Information:
    - As a reference, we can consider the page created at the University of Los Andes for the same purpose of facilitating the process of choosing professors. This page has shown such good results that it has been extended from the University of Los Andes to universities like the National University, University of Rosario, and Pontifical University.
 
-c) *Description of the Problems to be Solved by the Software:*
+c) Description of the Problems to be Solved by the Software:
    - Lack of reliable and easily available information about professors at EAFIT University.
    - Difficulty for students to make informed decisions when selecting professors for their courses.
    - Higher likelihood of student dissatisfaction due to poorly informed choices.
