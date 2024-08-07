@@ -203,15 +203,12 @@ Each team must define at least 5 usability requirements.
 * PR06: Ratings and reviews must update in real-time, reflecting any changes within 5 seconds of their submission.
 
 ### 3.5. Logical Database Requirements
-Specify the logical requirements for any information that is to be placed into a database, including:
-- Types of information used by various functions;
-- Frequency of use;
-- Accessing capabilities;
-- Data entities and their relationships;
-- Integrity constraints;
-- Data retention requirements.
-
-Each team must define at least 5 logical database requirements.
+* LDR01: The system must store and manage information for users (user ID, name, email address, encrypted password), teachers (teacher ID, name, subjects, ratings), reviews and ratings (review ID, user ID, teacher ID, rating, comment, date), and subjects (subject ID, subject name).
+* LDR02: The information of reviews and ratings must be frequently accessed every time users visit a teacher's profile, while user information is accessed during login and registration.
+* LDR03: Users must have access to their own reviews and ratings, and administrators must have access to all information to manage the system.
+* LDR04: The system must establish relationships between data entities, such as the one-to-many relationship between users and reviews, and between teachers and reviews.
+* LDR05: The system must ensure data integrity through constraints such as the uniqueness of user email addresses, the validation of the existence of subjects, and the restriction of ratings between 1 and 5 stars.
+* LDR06: The system must retain information on users, teachers, reviews, and activities for a minimum period of five years, allowing for future consultation and auditing.
 
 ### 3.6. Design Constraints
 A requirement that limits the options open to a designer of a solution by imposing immovable boundaries and limits (e.g., the system shall incorporate a legacy or provided system element, or certain data shall be maintained in an on-line repository). Specify constraints on the system design imposed by external standards, regulatory requirements, or project limitations.
