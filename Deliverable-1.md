@@ -34,18 +34,6 @@ ProfePulse is an independent web application designed to assist students in sele
 * Responsible for managing user accounts, teacher profiles, and review content.
 
 #### 1.3.4. Limitations
-Provide a general description of any other items that will limit the supplier's options, including:
-- Regulatory policies;
-- Hardware limitations (e.g., signal timing requirements);
-- Interfaces to other applications;
-- Parallel operation;
-- Audit functions;
-- Control functions;
-- Signal handshake protocols (e.g., XON-XOFF, ACK-NACK);
-- Quality requirements (e.g., reliability);
-- Criticality of the application;
-- Safety and security considerations;
-- Physical/mental considerations.
 #### Regulatory Policies:
 * Reviews must adhere to an appropriate language and conduct (e.g., no disrespect, insults, etc.).
 #### Hardware Limitations:
