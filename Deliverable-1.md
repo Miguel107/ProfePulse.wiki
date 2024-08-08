@@ -54,7 +54,15 @@ Provide a general description of any other items that will limit the supplier's 
 * The system should support multiple users simultaneously without performance degradation.
 #### Quality Requirements:
 * High reliability and availability, especially during critical periods like course selection.
-
+####Control Functions:
+* Administrative Control: Administrators must have robust control functions to manage user accounts, teacher profiles, and reviews. This includes the ability to add, edit, or remove content and suspend or ban users who violate policies.
+####Signal Handshake Protocols
+* Communication Protocols: The system should use secure communication protocols (HTTP/HTTPS) for data transmission between the client and server to ensure data security and integrity.
+####Criticality of the Application
+* High Availability: Given its importance in helping students make informed decisions about their courses, ProfePulse must be available 24/7 with minimal downtime.
+* Impact on Student Satisfaction: The accuracy and reliability of the information provided directly impact student satisfaction and academic performance.
+####Interfaces to Other Applications:
+* Lack of Direct Integration: ProfePulse will not directly interface with the university’s existing registration or academic systems. Manual data input or scraping tools might be necessary to keep teacher profiles and class schedules updated.
 ### 1.4. Definitions
 * API (Application Programming Interface): A set of protocols for building and interacting with software applications.
 * HTTP/HTTPS (HyperText Transfer Protocol/Secure): Protocols for transmitting data over the web, with HTTPS providing a secure layer.
