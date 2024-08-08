@@ -217,15 +217,7 @@ Each team must define at least 5 usability requirements.
 * DC04: The system must include a disclaimer stating that it is not responsible for the veracity of the comments and ratings published, as these represent personal and subjective opinions of the students.
 
 ## 4. Video
-Add the link to the video, ensuring access: YouTube, Vimeo.
-All members must appear in the video.
-- Video length: minimum 5 minutes - maximum 10 minutes.
-- Content of the video:
-  - Name of project or team.
-  - Problem / opportunity / need.
-  - Team members.
-  - Proposed solution (explain your value proposal).
-  - Top 12 functional requirements (prioritization activity must be done first).
+* [ProfePulse](https://youtu.be/8ou88KCFHiE)
 
 ## 5. Project Management
 Create the project in GitHub and record top 20 requirements.
