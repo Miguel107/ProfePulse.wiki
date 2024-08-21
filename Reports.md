@@ -1,4 +1,5 @@
 1. [Weekly 1(24-07-24)](https://github.com/Miguel107/ProfePulse/wiki/Weekly-1) 
 2. [Weekly 2(31-08-24)](https://github.com/Miguel107/ProfePulse/wiki/Weekly-2)
 3. [Weekly 3(7-08-24)](https://github.com/Miguel107/ProfePulse/wiki/Weekly-3)
+4. [Weekly 4(14-08-24)](https://github.com/Miguel107/ProfePulse/wiki/Weekly-4)
 
