@@ -1,1 +1,2 @@
 ## David Restrepo
+This week, I, along with the team, conducted a retrospective of Sprint 1, where we reflected on what we should continue doing, what we need to improve, what we should stop doing, and the suggestions and feedback we received during the review. Next week, I will work with the team to continue designing the next Sprint.
