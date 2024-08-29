@@ -6,4 +6,5 @@ Welcome to ProfePulse. Here you will find the activities of the project.
 5. [Domain Model](https://github.com/Miguel107/ProfePulse/wiki/Domain-Model)
 6. [High Level Diagram](https://github.com/Miguel107/ProfePulse/wiki/High-Level-Diagram)
 7. [DB Diagram](https://github.com/Miguel107/ProfePulse/wiki/DB-Diagram)
+8. [Deployment Model](https://github.com/Miguel107/ProfePulse/wiki/Deployment-Model)
 
