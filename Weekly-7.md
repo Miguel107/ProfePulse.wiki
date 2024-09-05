@@ -1,0 +1,2 @@
+## David Restrepo
+This week, we completed the mockups for ProfePulse, which will give us a clear view of what we want to develop. We also started working on the requirements, and I am handling the registration and login requirements. I encountered no issues with this. Next week, I will finalize these requirements.
