@@ -3,3 +3,7 @@ This week, I worked on the deliverable 1, doing the deployment diagram and some 
 
 ## David Restrepo
 This week, we completed the mockups for ProfePulse, which will give us a clear view of what we want to develop. We also started working on the requirements, and I am handling the registration and login requirements. I encountered no issues with this. Next week, I will finalize these requirements.
+
+
+## Miguel Angel Arcila Cifuentes
+This week, I work on deliverable 1, doing the DB diagram. We also started working on the requirements. I encountered no issues with this. Next week, we will complete the requirements.
