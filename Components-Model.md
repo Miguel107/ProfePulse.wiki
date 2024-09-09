@@ -1,1 +1,2 @@
-<img width="794" alt="Captura de pantalla 2024-08-29 a la(s) 11 54 38 a  m" src="https://github.com/user-attachments/assets/6960f560-8d1f-47c0-9c07-b4e670999e78">
+
+<img width="751" alt="Captura de pantalla 2024-09-08 a la(s) 10 48 10 p  m" src="https://github.com/user-attachments/assets/5a8133b6-c8e5-4079-9e0d-bd8808576be2">
