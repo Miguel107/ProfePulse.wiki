@@ -22,8 +22,10 @@
 ![image](https://github.com/user-attachments/assets/39085072-4566-469f-875a-191cbbaf43b4)
 ### Search:
 ![image](https://github.com/user-attachments/assets/0012631e-38d5-4d5a-af80-1fe60e900f42)
-
-
+### Teachers:
+![image](https://github.com/user-attachments/assets/aecdbcb1-c17d-4ca4-a809-cb8a2501d571)
+### Add review:
+![image](https://github.com/user-attachments/assets/222d5eb7-f775-4938-b28b-7a02b385d819)
 
 ## 3. Repository
 
