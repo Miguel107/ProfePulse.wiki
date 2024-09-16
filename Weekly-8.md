@@ -1,4 +1,5 @@
 ## Sebastián Castaño
+This week I did the requirements I was responsible for, about mass upload and teacher's filtering. The only issue I had was on thinking how I will do the front-end, the design of the front-end. For next week, we will plan the next sprint and divide the requirements to start developing.
 
 ## David Restrepo
 This week, I was responsible for developing the two requirements we set out to complete: the login/logout functionality and the user registration feature. Additionally, I prepared the pitch for the review. During the development of these tasks, I did not encounter any significant issues. Next week, we will meet to begin planning the upcoming sprint, taking into account the feedback we received to enhance the user experience and produce a product of the highest possible quality.
