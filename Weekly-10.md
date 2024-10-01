@@ -1,0 +1,2 @@
+## David Restrepo
+This week, we began designing Sprint 3, identifying the requirements we will develop and assigning responsibilities for each task. We did not encounter any major issues with this process. Next week, we will complete this task and start developing the identified requirements.
