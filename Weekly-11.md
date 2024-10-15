@@ -1,0 +1,2 @@
+## Sebastián Castaño
+This week I began with the development of my requirements. I didn't have any issue with the development of them. For next week, I will finish the development and polish aspects.
