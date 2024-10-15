@@ -8,4 +8,5 @@ Welcome to ProfePulse. Here you will find the activities of the project.
 7. [DB Diagram](https://github.com/Miguel107/ProfePulse/wiki/DB-Diagram)
 8. [Deployment Model](https://github.com/Miguel107/ProfePulse/wiki/Deployment-Model)
 9. [Components Model](https://github.com/Miguel107/ProfePulse/wiki/Components-Model)
+10. [Logo](https://github.com/Miguel107/ProfePulse/wiki/Logo)
 
