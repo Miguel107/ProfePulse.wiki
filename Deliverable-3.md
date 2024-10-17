@@ -9,14 +9,13 @@
 ## 2. Corporate Image
 
 ## 3. Repository
-
+[Link Repository](https://github.com/Miguel107/ProfePulse/tree/david)
 ## 4. Video
 [Link Video](https://www.youtube.com/watch?v=ZUMvrzdg5vk)
 ## 5. Project Management
 ### 5.1. Backlog
-
+[Backlog](https://github.com/Miguel107/ProfePulse/wiki/Reports)
 ### 5.2. Weekly Meetings
-
+[Weekly](https://github.com/Miguel107/ProfePulse/wiki/Reports)
 ### 5.3. Retrospective
-
-## 6. Sprint Review
+[Retrospective](https://github.com/Miguel107/ProfePulse/wiki/Reports)
