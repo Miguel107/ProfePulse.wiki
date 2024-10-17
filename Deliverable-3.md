@@ -11,7 +11,7 @@
 ## 3. Repository
 
 ## 4. Video
-[Link Video](https://youtu.be/uACnyXqtkyg)
+[Link Video](https://www.youtube.com/watch?v=ZUMvrzdg5vk)
 ## 5. Project Management
 ### 5.1. Backlog
 
