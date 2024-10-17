@@ -1,13 +1,13 @@
 # Deliverable 3
 ## 1. Architecture & Data
 ### 1.1. Deployment Diagram
-
+[Deployment Model](https://github.com/Miguel107/ProfePulse/wiki/Deployment-Model)
 ### 1.2. Component Diagram
-
+[Components Model](https://github.com/Miguel107/ProfePulse/wiki/Components-Model)
 ### 1.3. Data Model
-
+[DB Diagram](https://github.com/Miguel107/ProfePulse/wiki/DB-Diagram)
 ## 2. Corporate Image
-
+![WhatsApp Image 2024-10-15 at 12 22 48 PM](https://github.com/user-attachments/assets/d708d76a-fe74-4619-a756-0a611c1b4e11)
 ## 3. Repository
 [Link Repository](https://github.com/Miguel107/ProfePulse/tree/david)
 ## 4. Video
