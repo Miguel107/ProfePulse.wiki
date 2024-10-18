@@ -1,0 +1,2 @@
+## David Restrepo 
+This week, I completed the development of the assigned requirements and, together with the team, conducted the sprint review. I did not encounter any issues during these activities. Next week, the team and I will analyze the previous sprint and begin designing the final sprint.
