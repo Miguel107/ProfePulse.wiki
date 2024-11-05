@@ -12,6 +12,7 @@
 11. [Weekly 11(02-10-24](https://github.com/Miguel107/ProfePulse/wiki/Weekly-11)
 12. [Weekly 12(16-10-24)](https://github.com/Miguel107/ProfePulse/wiki/Weekly-12)
 13. [Weekly 13(23-10-24)](https://github.com/Miguel107/ProfePulse/wiki/Weekly-13)
+14. [Weekly 14(30-10-24)](https://github.com/Miguel107/ProfePulse/wiki/Weekly-14)
 15. [Weekly 15(06-11-24)](https://github.com/Miguel107/ProfePulse/wiki/Weekly-15)
 ***
 ### Retrospective
