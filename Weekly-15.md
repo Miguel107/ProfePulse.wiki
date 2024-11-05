@@ -1,0 +1,2 @@
+## David Restrepo
+This week, I focused on making corrections to the application, specifically refining the use of the API and enhancing the overall design. I didn’t encounter many issues with these tasks. Next week, I’ll concentrate on developing the requirements planned for this final sprint.
