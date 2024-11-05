@@ -1,0 +1,2 @@
+## David Restrepo
+This week, the team and I conducted a retrospective of the previous sprint and began planning the next one. I encountered no issues with these activities. Next week, I will continue with the planning of this final sprint.
