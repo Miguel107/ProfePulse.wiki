@@ -3,3 +3,6 @@ This week, I completed the development of the assigned requirements and, togethe
 
 ## Miguel Angel Arcila Cifuentes
 This week, I finished developing the assigned requirements and, along with the team, carried out the sprint review. There were no issues during these tasks. Next week, the team and I will review the previous sprint and start planning the final sprint.
+
+## Sebastián Castaño
+This week I finished the development of my requirements. Also, we did the sprint review. I had an issue doing the requirement of statistics. Next week, we will talk about the last sprint.
