@@ -7,12 +7,7 @@ requirements must be written in the correct format.
 
 
 **2. Infographic**
-Make an Infographic of the Product/Service, which should contain the following parts:
-1. Product Name
-2. Authors + University
-3. Problem it solves
-4. Product description
-5. Innovation, Differentiators, Product Benefits
+![image](https://github.com/user-attachments/assets/a9bbe165-735e-4b58-bdf5-dbc0b3a67d52)
 
 **3. System design**
 
