@@ -7,6 +7,7 @@ requirements must be written in the correct format.
 
 
 **2. Infographic**
+
 ![image](https://github.com/user-attachments/assets/a9bbe165-735e-4b58-bdf5-dbc0b3a67d52)
 
 **3. System design**
