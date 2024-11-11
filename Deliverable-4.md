@@ -37,3 +37,16 @@ suggested to make a standardized relational model.].
 **4. Usability analysis**
 [Perform a usability analysis of the solution. Capture information of users interacting with the solution
 and fill in the following table.]
+
+**5. Future work** 
+Peer Comparisons:
+Allow professors to benchmark their ratings against peers in similar fields to identify strengths and areas for improvement.
+
+Student Success Metrics:
+Incorporate analytics linking professor performance to student success rates, such as course completion and grades.
+
+Mobile App Integration:
+Develop a user-friendly mobile app for easy access to reviews, notifications, and updates.
+
+Integration with University Systems:
+Synchronize with Learning Management Systems (LMS) like Moodle or Blackboard to streamline student access.
