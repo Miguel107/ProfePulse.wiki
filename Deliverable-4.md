@@ -36,7 +36,7 @@ suggested to make a standardized relational model.].
 
 **4. Usability analysis**
 
-![image](https://github.com/user-attachments/assets/7f06b97b-0c23-4e85-ab9a-9b4d3f7d3b3e)
+![image](https://github.com/user-attachments/assets/23ece0f1-3476-4325-aea0-51bf5718b69e)
 
 **5. Future work** 
 
