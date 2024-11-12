@@ -35,8 +35,8 @@ suggested to make a standardized relational model.].
 
 
 **4. Usability analysis**
-[Perform a usability analysis of the solution. Capture information of users interacting with the solution
-and fill in the following table.]
+
+![image](https://github.com/user-attachments/assets/7f06b97b-0c23-4e85-ab9a-9b4d3f7d3b3e)
 
 **5. Future work** 
 
