@@ -2,8 +2,11 @@
 [List all functional requirements from Deliverable 1 and indicate which were developed and which were
 not. If new requirements were defined in the project's development, add them to this table as well. The
 requirements must be written in the correct format.
-
-
+| Requirement identifier | Requirement | Developed |
+|--------------|--------------|--------------|
+|   |   |   |
+|   |   |   |
+|   |   |   |
 
 
 **2. Infographic**
