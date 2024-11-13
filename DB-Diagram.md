@@ -1,5 +1,5 @@
 
-<img width="733" alt="Captura de pantalla 2024-10-17 a la(s) 10 32 05 a m" src="https://github.com/user-attachments/assets/b35d1087-3105-467a-b27b-ad5d81373538">
+<img width="774" alt="Captura de pantalla 2024-11-13 a la(s) 4 17 17 p m" src="https://github.com/user-attachments/assets/fc4a1424-3d98-450a-b1ae-0866d274dea0">
 
 
 
