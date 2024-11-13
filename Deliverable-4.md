@@ -34,26 +34,12 @@ requirements must be written in the correct format.
 
 **3. System design**
 
-**3.1. Deployment View**
-
-[Make a Deployment Diagram illustrating how the different elements of the system (physical
-product, software, hardware, networks) are integrated to provide the required functionality. The
-diagram should show the selected architecture. Include the technologies to be used, including
-names and, if applicable, versions of those technologies. This diagram must be made in a CASE
-tool and respect the rules of the graphical notation of UML.]
-
-**3.2. Implementation View**
-
-[Make a Component Diagram representing the software modules and their dependency
-relationships. The diagram must represent all functional requirements. This diagram must be
-made in a CASE tool and respect the rules of the graphical notation of UML.]
-
-**3.3. Data Model**
-
-[Present the Data Model of your product. A data model shows the logical structure of the data,
-including the relationships between them, how they are stored and how they are accessed. All
-this corresponds to the management of information in a permanent way (persistence). It is
-suggested to make a standardized relational model.].
+### 3.1. Deployment Diagram
+[Deployment Model](https://github.com/Miguel107/ProfePulse/wiki/Deployment-Model)
+### 3.2. Component Diagram
+[Components Model](https://github.com/Miguel107/ProfePulse/wiki/Components-Model)
+### 3.3. Data Model
+[DB Diagram](https://github.com/Miguel107/ProfePulse/wiki/DB-Diagram)
 
 
 **4. Usability analysis**
