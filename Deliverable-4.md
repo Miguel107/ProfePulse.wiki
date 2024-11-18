@@ -61,7 +61,9 @@ Integration with University Systems:
 Synchronize with Learning Management Systems (LMS) like Moodle or Blackboard to streamline student access.
 
 **6. Repository**
-https://github.com/Miguel107/ProfePulse
+
+[Repository](https://github.com/Miguel107/ProfePulse)
 
 **7. Video**
-https://youtu.be/9MFwCbUMi3c
+
+[Video](https://youtu.be/9MFwCbUMi3c)
